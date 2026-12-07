@@ -1,0 +1,92 @@
+.finalStandings.panel {
+  border-color: #c8bc9a;
+}
+.finalStandings .panelHead {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(112deg,#143a32,#205344 63%,#12392f);
+  color: #fff7e5;
+  border-bottom: 3px double #d3bc81;
+}
+.finalStandings .panelHead::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-radial-gradient(circle at 102% 125%,transparent 0 13px,#e5ca8729 14px,transparent 15px 21px);
+  mask-image: linear-gradient(95deg,transparent 35%,#000 96%);
+}
+.finalStandings .panelHead .ibox {
+  color: #ffdf8f;
+  background: #153a31;
+  border: 1px solid #d2b478;
+  border-radius: 50%;
+  outline: 1px solid #b4975d;
+  outline-offset: 3px;
+  margin-inline: 0;
+}
+.finalStandings .panelHead h2,.awardTitle {
+  font-family: "Yu Mincho","Hiragino Mincho ProN","Noto Serif JP",serif;
+}
+.finalStandings .panelHead h2 {letter-spacing:.12em}
+.finalStandings .panelHead small {color:#e7ce93}
+.finalStandings .panelHead .bubble {color:#f5e4b7;background:#21483b;border:1px solid #9e8d63}
+.finalStandings .ranks thead th {background:#f7f6f0}
+.finalStandings .ranks tbody tr.gold {--row-tint:#fff1cb;--row-edge:#bc8a32}
+.finalStandings .ranks tbody tr.silver {--row-tint:#edf1f5;--row-edge:#8c9aaa}
+.finalStandings .ranks tbody tr.bronze {--row-tint:#f9eadc;--row-edge:#ad7858}
+.finalStandings .ranks tbody tr:is(.gold,.silver,.bronze) {
+  background:linear-gradient(100deg,var(--row-tint),#fff 85%);
+}
+.finalStandings .ranks tbody tr:is(.gold,.silver,.bronze) td:first-child {
+  box-shadow:inset 3px 0 var(--row-edge);
+}
+.finalStandings .ranks tbody tr.gold td button {font-weight:750}
+.finalStandings .ranks td:first-child {padding:6px 10px}
+.finalStandings .ranks tr:is(.gold,.silver,.bronze) td {height:63px}
+.finalStandings .ranks tr.jade td {height:51px}
+.resultAward {
+  --ink:#215340;--rim:#8ea998;--light:#f7f8ee;--metal:#a7c4ad;--ribbon:#3d6b58;
+  display:inline-flex;align-items:center;justify-content:flex-start;gap:8px;white-space:nowrap;
+  font-size:.95rem;line-height:1.2;color:var(--ink);
+}
+.resultAward.gold {--ink:#714600;--rim:#a57c33;--light:#fff7cf;--metal:#dea94c;--ribbon:#936523}
+.resultAward.silver {--ink:#394b60;--rim:#8392a2;--light:#f9fcff;--metal:#b1bfcc;--ribbon:#596c82}
+.resultAward.bronze {--ink:#763e25;--rim:#a47151;--light:#ffecdc;--metal:#d4966d;--ribbon:#85583e}
+.awardSeal {
+  position:relative;isolation:isolate;display:inline-grid;place-items:center;
+  width:31px;height:31px;flex:none;margin-bottom:4px;
+}
+.awardSeal::before {
+  content:"";position:absolute;z-index:-2;left:19%;right:19%;top:66%;bottom:-20%;
+  background:linear-gradient(90deg,var(--ribbon) 47%,var(--light) 50%,var(--ribbon) 54%);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 74%,0 100%);
+}
+.awardSeal::after {
+  content:"";position:absolute;z-index:-1;inset:0;border-radius:50%;
+  background:linear-gradient(138deg,var(--metal),var(--light) 41%,var(--metal) 74%,var(--light));
+  border:1px solid var(--rim);box-shadow:inset 0 0 0 2px var(--light),inset 0 0 0 3px var(--rim),0 1px 2px #27332427;
+}
+.resultAward .awardTitle {font-weight:800;letter-spacing:.035em}
+.resultAward.gold .awardTitle {font-size:1.12em;letter-spacing:.12em}
+.resultAward.jade .awardSeal {width:24px;height:24px;margin-bottom:0}
+.resultAward.jade .awardSeal::before {display:none}
+.resultAward.jade .awardSeal svg {width:13px;height:13px}
+.resultAward.jade .awardTitle {font-size:.9em}
+.unplaced {color:#606b65;font-size:.79rem;white-space:nowrap}
+.personalAward {display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.personalAward .resultAward {padding:6px 12px;border:1px solid var(--rim);border-radius:5px;background:linear-gradient(115deg,var(--light),white)}
+@media(max-width:620px){
+  .finalStandings .ranks td:first-child {padding:6px 4px}
+  .finalStandings .ranks .resultAward {flex-direction:column;gap:4px;font-size:.78rem}
+  .finalStandings .ranks .awardSeal {width:26px;height:26px}
+  .finalStandings .ranks .awardSeal svg {width:15px;height:15px}
+  .finalStandings .ranks .jade .awardSeal {width:17px;height:17px}
+  .finalStandings .ranks .jade .awardSeal svg {width:10px;height:10px}
+  .finalStandings .ranks .jade .awardTitle {font-size:.97em}
+}
+@media(min-width:621px){
+ .finalStandings .ranks .resultAward{display:grid;grid-template-columns:31px max-content;justify-content:start;align-items:center;text-align:start}
+ .finalStandings .ranks .awardSeal{justify-self:center}
+}

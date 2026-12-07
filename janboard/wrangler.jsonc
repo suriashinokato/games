@@ -1,0 +1,27 @@
+{
+  "name": "janboard",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ],
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "janboard-tournaments",
+      "migrations_dir": "migrations",
+      "database_id": "1f01b15b-35e8-47ec-be0f-af412cf4de52"
+    }
+  ],
+  "observability": {
+    "enabled": false
+  },
+  "account_id": "bccf0ae5aaa06cc92d4bfa5ef7e1f4d9"
+}

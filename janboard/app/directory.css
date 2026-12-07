@@ -1,0 +1,24 @@
+.brandLink,.homeLink,.eventCard,.sampleLink{color:inherit;text-decoration:none}
+.homeLink{display:inline-flex;align-items:center;gap:7px;color:#225a49;font-size:.88rem;font-weight:650;min-height:44px}
+.homeLink:hover{text-decoration:underline}
+main.directory{margin:clamp(28px,5vw,66px) auto}
+.directory h1{font-size:clamp(1.65rem,3.4vw,2.55rem);line-height:1.4;letter-spacing:.05em;color:#173f35;margin:0 0 22px}
+.eventGrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.eventCard{display:flex;flex-direction:column;align-items:flex-start;position:relative;isolation:isolate;overflow:hidden;border:1px solid #d9e2dc;border-radius:16px;background:#fff;padding:clamp(20px,3.6vw,36px) var(--panel-inset);min-width:0;color:#183d32}
+.eventCard:hover,.sampleLink:hover{box-shadow:0 4px 16px #102a2015;border-color:#87ab99}
+.eventStatus{border-radius:30px;font-weight:650;font-size:.78rem;background:#edf2ee;color:#4b6357;padding:4px 12px}
+.eventCard h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:17px 0 10px}
+.eventDate,.eventAction{display:flex;align-items:center;gap:8px}
+.eventDate{font-size:.88rem;color:#53665c}
+.eventAction{justify-content:space-between;width:100%;border-top:1px solid #e3e9e5;margin-top:28px;padding-top:15px;font-weight:700;font-size:.95rem}
+.currentEvent{background:#154d40 url(/rings.svg) right -40px top/auto 120% no-repeat;color:white;border-color:#154d40}
+.currentEvent .eventStatus{background:#f4e8ba;color:#56421c}
+.currentEvent .eventDate{color:#dae9df}
+.currentEvent .eventAction{border-color:#ffffff39}
+.sampleLink{display:flex;align-items:center;gap:14px;margin-top:24px;padding:18px var(--panel-inset);background:white;border:1px solid var(--border);border-radius:13px}
+.sampleLink>svg{margin-left:auto;color:#5c7167}
+.sampleLink small{display:block;margin-top:3px;color:#617167}
+.directoryError{grid-column:1/-1}
+@media(max-width:680px){.eventGrid{grid-template-columns:1fr;gap:13px}.eventCard{padding:20px var(--panel-inset)}.eventCard h2{margin:11px 0 7px}.eventAction{margin-top:17px;padding-top:12px}.sampleLink{margin-top:18px;padding:16px var(--panel-inset)}.top .tools{gap:12px}.top .tools .readonly{display:none}}
+@media(max-width:370px){.top .tools{gap:8px}.top .tools .adminBtn{padding:6px 8px}.homeLink{font-size:.8rem}}
+.eventCard .eventLinks{margin-top:auto;width:100%;padding-top:20px}.eventCard .eventAction{margin:0;color:inherit;text-decoration:none;min-height:44px}.eventAction::after{content:"";position:absolute;inset:0}.eventCard:focus-within{outline:2px solid #678d7b;outline-offset:2px}.eventEntry{display:inline-flex;gap:7px;align-items:center;position:relative;min-height:44px;color:inherit;text-underline-offset:4px;font-size:.9rem}.eventLinks a:focus-visible{outline:2px solid currentColor;outline-offset:1px}

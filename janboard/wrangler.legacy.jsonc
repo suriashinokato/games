@@ -1,0 +1,11 @@
+{
+  "name": "janboard-73",
+  "main": "worker/legacy-redirect.mjs",
+  "account_id": "bccf0ae5aaa06cc92d4bfa5ef7e1f4d9",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  }
+}
